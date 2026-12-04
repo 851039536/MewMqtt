@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MewMqtt.Sample</RootNamespace>
+    <AssemblyName>MewMqtt.Sample</AssemblyName>
+    <IsPackable>false</IsPackable>
+    <!-- 顶层语句需要 C# 9；样例工程单独覆盖，库本身仍是 C# 8 -->
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MewMqtt\MewMqtt.csproj" />
+  </ItemGroup>
+
+</Project>

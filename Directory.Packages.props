@@ -1,0 +1,17 @@
+<Project>
+  <!-- 中央版本管理（CPM）：csproj 中只写 <PackageReference Include="X" />，版本统一登记在这里。 -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 运行时依赖（MQTTnet v3 API：Client.Options / Server / Extensions.ManagedClient） -->
+    <PackageVersion Include="MQTTnet" Version="3.1.2" />
+    <PackageVersion Include="MQTTnet.Extensions.ManagedClient" Version="3.1.2" />
+
+    <!-- 测试依赖 -->
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="2.4.5" />
+  </ItemGroup>
+</Project>

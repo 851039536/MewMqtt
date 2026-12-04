@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MewMqtt", "src\MewMqtt\MewMqtt.csproj", "{8D4E5F77-C0A6-4C7F-0145-8ACDF4923D67}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MewMqtt.Tests", "tests\MewMqtt.Tests\MewMqtt.Tests.csproj", "{9E5F6088-D1B7-4D80-1256-9BDEF5A43E78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MewMqtt.Sample", "samples\MewMqtt.Sample\MewMqtt.Sample.csproj", "{AF607199-E2C8-4E91-2367-ACEF06B54F89}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D4E5F77-C0A6-4C7F-0145-8ACDF4923D67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D4E5F77-C0A6-4C7F-0145-8ACDF4923D67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D4E5F77-C0A6-4C7F-0145-8ACDF4923D67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D4E5F77-C0A6-4C7F-0145-8ACDF4923D67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E5F6088-D1B7-4D80-1256-9BDEF5A43E78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E5F6088-D1B7-4D80-1256-9BDEF5A43E78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E5F6088-D1B7-4D80-1256-9BDEF5A43E78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E5F6088-D1B7-4D80-1256-9BDEF5A43E78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF607199-E2C8-4E91-2367-ACEF06B54F89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF607199-E2C8-4E91-2367-ACEF06B54F89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF607199-E2C8-4E91-2367-ACEF06B54F89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF607199-E2C8-4E91-2367-ACEF06B54F89}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B07182AA-F3D9-4FA2-3478-BDF017C65A9A}
+	EndGlobalSection
+EndGlobal
